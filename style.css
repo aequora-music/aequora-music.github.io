@@ -114,3 +114,12 @@ h2 { font-size: 13px; letter-spacing: 0.24em; text-transform: uppercase; color: 
 .site-foot a { color: var(--text-quiet); }
 
 @media (prefers-reduced-motion: reduce) { .card .thumb img { transition: none; } }
+/* Connect page (QR code at gigs): one column of large tap targets */
+.connect { max-width: 460px; padding-top: 56px; padding-bottom: 64px; text-align: center; }
+.connect-mark { display: block; width: min(100%, 380px); height: auto; margin: 0 auto 12px; }
+.connect-sub { color: var(--text-quiet); margin: 0 0 32px; font-size: 15px; letter-spacing: 0.04em; }
+.connect-links { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.connect-links .btn { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 20px; font-size: 17px; border-radius: 14px; text-align: left; }
+.connect-links .btn-quiet { background: var(--bg-raised); color: var(--text); }
+.connect-links .btn-quiet:hover { color: var(--text); }
+.connect-links .btn span { font-weight: 400; font-size: 14px; opacity: 0.72; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
